@@ -3,7 +3,7 @@ OBD2 (On-Board Diagnostics 2) is a high-level protocol which allows access to yo
 
 ## Initialisation
 
-The OBD2 class is initialised as below with the file name of the serial port the ELM327 is connected to, this is likely to be under `/dev/` in Linux. This can be used with USB or Bluetooth ELM327 modules. The constructor will set up the connection to the ELM327, setting the _connected_ data member to _true_ if successful.
+The OBD2 class is initialised as below with the file name of the serial port the ELM327 is connected to, this is likely to be under `/dev/` in Linux. This can be used with USB or Bluetooth ELM327 modules. The constructor will set up the connection to the ELM327, setting the `connected` data member to _true_ if successful.
 
 ```
 obd2 myOBD("/dev/rfcomm0");
@@ -22,5 +22,7 @@ std::cout<<RPM_reply_hex<<std::endl; //will print for example 410C1AF8
 float RPM_value = myOBD.decoded_cmd(RPM_request);
 std::cout<<RPM_value<<" RPM"<<std::endl; //will print for example 1726 RPM
 ```
+
+It is very likely that your vehicle will not support every possible PID. Upon the first successful connection to your vehicle, the supported PIDs will be saved to your computer. These can then be accessed using the std::vector `supported_pids`. A re-scan can be forced by calling `obd2::scan_pids`.
 
 
