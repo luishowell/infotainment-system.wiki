@@ -9,4 +9,18 @@ The OBD2 class is initialised as below with the file name of the serial port the
 obd2 myOBD("/dev/rfcomm0");
 ```
 
+## Sending OBD2 Commands
+
+There are two functions which can be used to send commands to the OBD2 module and receive a reply: `obd2::send_cmd` and `obd2::decoded_cmd`. `send_cmd` is the more basic function which will return a string of the hex reply from the OBD2 module. `decoded_cmd` is used for live vehicle data requests where the response will be decoded and the actual physical value returned. A list of OBD2 commands can be found [here](https://en.wikipedia.org/wiki/OBD-II_PIDs). An OBD2 command is formed from a service number (e.g 01) and a PID (e.g 0C).
+
+```c++
+std::string RPM_request = "010C"
+
+std::string RPM_reply_hex = myOBD.send_cmd(RPM_request);
+std::cout<<RPM_reply_hex<<std::endl; //will print for example 410C1AF8
+
+float RPM_value = myOBD.decoded_cmd(RPM_request);
+std::cout<<RPM_value<<" RPM"<<std::endl; //will print for example 1726 RPM
+```
+
 
