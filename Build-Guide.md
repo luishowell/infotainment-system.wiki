@@ -1,5 +1,1 @@
-## Hardware
-
-## Software
-
-## BOM
+## Placeholder
