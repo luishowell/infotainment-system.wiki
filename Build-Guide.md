@@ -8,8 +8,10 @@ The hardware can be constructed as follows:
 
 1. Manufacture and solder the [shield PCB](https://github.com/luishowell/infotainment-system/tree/master/Hardware/PCBs/ShieldPCB)
 
-![Alt text](Media/WikiImages/BuildGuide/SolderingInProgress.jpg)
-![Alt text](Media/WikiImages/BuildGuide/SolderedPCB.jpg)
+.|  .
+:-------------------------:|:-------------------------:
+![](https://github.com/luishowell/infotainment-system/blob/master/Media/WikiImages/BuildGuide/SolderingInProgress.jpg)  |  ![](https://github.com/luishowell/infotainment-system/blob/master/Media/WikiImages/BuildGuide/SolderedPCB.jpg)
+
 
 2. Mount the RaspberryPi to the screen
 
