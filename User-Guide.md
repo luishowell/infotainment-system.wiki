@@ -30,4 +30,6 @@ This screen allows you to play MP3 files from within the infotainment system. MP
 This screen can aid you in parking by providing a view from a reversing camera and 6 ultrasonic sensors. The distance detected by each sensor is shown by the moving bars on the left side of the screen. If the car stereo is connected using the 3.5mm jack, a series of beeps will be heard indicating the distance to the closest object. As the distance decreases, the frequency of the beeps will increase.
 
 ### Fault Codes
+
+This screen allows you to read diagnostic trouble codes (DTCs) which represent a fault with the vehicle. This can be very valuable as it allows you to identify and then fix issues with your car. On the right of the screen are the get and clear error code buttons. The get error codes button will read the DTCs currently stored on your vehicle and show their code and description in the table to the left. The clear error codes button will remove all stored DTCs on the vehicle. Please note for some cars, clearing the error codes requires a special state such as the ignition is on but the engine must not be running. It is important the error codes not be cleared unless the fault has been fixed.
  
