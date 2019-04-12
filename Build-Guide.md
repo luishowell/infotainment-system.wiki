@@ -20,5 +20,4 @@ sh infotainment-install.sh
 cd Software/
 sh BuildAll.sh 
 ```
-The program can then be run from the _Software/_ directory with `sh run.sh`. For full usage instructions, please see the [user guide](https://github.com/luishowell/infotainment-system/wiki/User-Guide)
-.
+The program can then be run from the _Software/_ directory with `sh run.sh`. For full usage instructions, please see the [user guide](https://github.com/luishowell/infotainment-system/wiki/User-Guide).
