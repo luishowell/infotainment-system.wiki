@@ -19,13 +19,15 @@ Once the program has completed its startup routine you will be presented with th
 
 ### Diagnostics
 
-This screen allows you to view and log live information from the vehicle and accelerometer. On the right hand of the screen are buttons showing the vehicle information which can be displayed. If a button is greyed out, the parameter is not supported by your vehicle. When a button is pressed, one of the two gauges on the left will be changed to that parameter. UPDATE WITH LOGGER INFO. The home button at the bottom of the display can be used to return to the home screen.
+This screen allows you to view and log live information from the vehicle and accelerometer. On the right hand of the screen are buttons showing the vehicle information which can be displayed. If a button is greyed out, the parameter is not supported by your vehicle. When a button is pressed, one of the two gauges on the left will be changed to that parameter. UPDATE WITH LOGGER INFO. For all screens, the home button at the bottom of the display can be used to return to the home screen.
 
 ### Media
 
-This screen allows you to play MP3 files from within the infotainment system. MP3 files can be selected using a file browser by hitting the load button at the top left of the screen. MP3 files selected will be added to a playlist shown in the centre of the screen. The remove button will remove the selected song from the playlist. The track can be played, paused or skipped using the buttons at the top. The volume bar can be found underneath these buttons. Underneath the playlist table is the track progress bar. The home button at the bottom of the display can be used to return to the home screen.
+This screen allows you to play MP3 files from within the infotainment system. MP3 files can be selected using a file browser by hitting the load button at the top left of the screen. MP3 files selected will be added to a playlist shown in the centre of the screen. The remove button will remove the selected song from the playlist. The track can be played, paused or skipped using the buttons at the top. The volume bar can be found underneath these buttons. Underneath the playlist table is the track progress bar.
 
 ### Parking Mode
+
+This screen can aid you in parking by providing a view from a reversing camera and 6 ultrasonic sensors. The distance detected by each sensor is shown by the moving bars on the left side of the screen. If the car stereo is connected using the 3.5mm jack, a series of beeps will be heard indicating the distance to the closest object. As the distance decreases, the frequency of the beeps will increase.
 
 ### Fault Codes
  
