@@ -1,5 +1,9 @@
 ## Hardware 
 
+### Parts List
+
+### Build Instructions
+
 The hardware can be constructed as follows:
 
 1. Manufacture and solder the [shield PCB](https://github.com/luishowell/infotainment-system/tree/master/Hardware/PCBs/ShieldPCB)
