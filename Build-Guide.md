@@ -2,7 +2,7 @@
 
 ### Parts List
 
-### Build Instructions
+### Instructions
 
 The hardware can be constructed as follows:
 
