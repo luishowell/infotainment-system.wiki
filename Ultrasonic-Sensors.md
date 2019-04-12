@@ -1,7 +1,7 @@
 ## Overview
 The [HC-SR04](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf) ultrasonic sensors in the system allow the distance from objects surrounding the car to be monitored. In this implementation, 6 ultrasonic sensors are connected around the car through 8-to-1 multiplexors. The control of the sensors in software is handled by the [sensor_board class](https://luishowell.github.io/infotainment-system/html/classsensor__board.html) which creates a multiplexor and ultrasonic sensor object. The classes use [WiringPi](http://wiringpi.com/) to control the RaspberryPi pins.
 
-## sensor_board Class
+## sensor_board class
 
 ### Overview
 The `sensor_board` class creates the multiplexor and ultrasonic_sensor objects and allows the reading of a given sensor to be reduced to a single function call. The class also inherits the `sensorPins_t` type from the [types.h](https://github.com/luishowell/infotainment-system/tree/master/Software/MainApp/inc/types.h) file.
