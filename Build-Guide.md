@@ -1,5 +1,35 @@
 ## Hardware 
 
+The hardware can be constructed as follows:
+
+1. Manufacture and solder the PCB
+
+2. Mount the RaspberryPi to the screen
+
+3. Mount the PCB to the RaspberryPi
+
+4. Attach the case
+
+5. Cut holes in the case for the sensor cables
+
+6. Manufacture the ultrasonic sensor cases
+
+7. Mount the ultrasonic sensors in the cases
+
+8. Connect the cable to the sensors
+
+9. Mount the screen in the car
+
+10. Connect the cables to the PCB and mount the sensors
+
+11. Connect and mount the rear-view camera
+
+12. Connect the OBD2 connector to the car
+
+13. Connect the 3mm port of the RaspberryPi to the car hi-fi system
+
+14. Power the RaspberryPi
+
 ## Software
 
 The program can be built as follows:
