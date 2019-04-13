@@ -1,6 +1,29 @@
 ## Hardware 
 
 ### Parts List
+To create the Let Me Infotain You system the following components are required. A method of 3D printing and PCB fabrication will also be required.
+
+- 1x RaspberryPi 3B
+- 1x 7-inch RaspberryPi Touch Screen
+- 1x RaspberryPi Touch Screen Case
+- 1x MMA8652FCR1 Accelerometer
+- 1x Torque Pro Elm 327 OBD 2 Bluetooth Adapter
+- 1x USB Camera (with USB extension cable)
+- 6x HC-SR04 Ultrasonic Distance Sensors
+- 6x 4-pin 3m LED Strip Cables (with headers)
+- 1x 3.5mm Aux Cable
+- 1x MicroUSB Cable
+- 2x CD4051 Analogue Multiplexors (SOIC-16 package)
+- 1x Right-Angle 2-pin MOLEX Header
+- 1x 0805 2k Resistor
+- 3x 0805 1k Resistor
+- 8x 0805 10k Resistor
+- 3x 0805 0.1uF Capacitor
+- 1x 0605 1uF Capacitor
+- 2x 20-pin Female Header
+- 4x M2.5 Standoffs
+- 4x M2.5 Screws
+
 
 ### Instructions
 
