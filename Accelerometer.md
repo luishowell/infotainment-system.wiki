@@ -35,4 +35,4 @@ myAcc.recordStatic();
 
 ## Advanced Usage
 
-Full information for each method can be found in the [Doxygen documentation](https://luishowell.github.io/infotainment-system/html/classMMA8652FCR1.html).
+Full information for each method can be found in the [Doxygen documentation](https://luishowell.github.io/infotainment-system/classMMA8652FCR1.html).
