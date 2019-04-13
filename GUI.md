@@ -3,7 +3,7 @@ The touchscreen GUI allows for easy access to the driver or passenger and has be
 
 The UML diagram of the classes is shown below.
 
-![](https://github.com/luishowell/infotainment-system/blob/master/Media/UML/GUIcollab.png)
+![](https://github.com/luishowell/infotainment-system/blob/master/Media/UML/GUICollab.png)
 
 ## StateManager class
 
