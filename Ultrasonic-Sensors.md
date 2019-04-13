@@ -90,6 +90,6 @@ bool success = mySens.getDistance(&myDist);
 ```
 
 ### Advanced Usage
-Full information for each method can be found in the [Doxygen documentation](https://luishowell.github.io/infotainment-system/html/classultrasonic__sensor.html).
+Full information for each method can be found in the [Doxygen documentation](https://luishowell.github.io/infotainment-system/classultrasonic__sensor.html).
 
 
