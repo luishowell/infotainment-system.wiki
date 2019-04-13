@@ -23,7 +23,7 @@ Once the program has completed its startup routine you will be presented with th
 
 ![diagnostics screen](https://github.com/luishowell/infotainment-system/blob/master/Media/Screenshots/diagnostics_screen.PNG?raw=true)
 
-This screen allows you to view and log live information from the vehicle and accelerometer. On the right hand of the screen are buttons showing the vehicle information which can be displayed. If a button is greyed out, the parameter is not supported by your vehicle. When a button is pressed, one of the two gauges on the left will be changed to that parameter. UPDATE WITH LOGGER INFO. For all screens, the home button at the bottom of the display can be used to return to the home screen.
+This screen allows you to view and log live information from the vehicle and accelerometer. On the right hand of the screen are buttons showing the vehicle information which can be displayed. If a button is greyed out, the parameter is not supported by your vehicle. When a button is pressed, one of the two gauges on the left will be changed to that parameter. To log data from the vehicle, the logging window can be opened with the journey logger button. Supported parameters which can be logged are in white while unsupported are red. Logging parameters can be selected by pressing the white box. Once all the desired parameters have been selected, logging can be started with the start logging button. When you have stopped the logging, the window may be closed and the data is saved as a .csv file in the main directory. For all screens, the home button at the bottom of the display can be used to return to the home screen.
 
 ### Media
 
