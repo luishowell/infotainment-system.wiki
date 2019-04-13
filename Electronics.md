@@ -27,7 +27,7 @@ A PCB was needed in the system to connect the ultrasonic sensors to the Raspberr
 The accelerometer was connected as recommended on the datasheet with decoupling on the supply and pull-up resistors on the I2C connections. The interrupt pins from the device are connected to GPIO pins on the RaspberryPi.
 
 #### Sensor Connections
-To reduce the number of connections to the RaspberryPi from the ultrasonic sensors, two [CD4051](http://www.ti.com/lit/ds/symlink/cd4051b.pdf) 8-to-1 analogue multiplexors were used to connect the trigger and echo pin from each sensor to the Pi. 
+To reduce the number of connections to the RaspberryPi from the ultrasonic sensors, two [CD4051](http://www.ti.com/lit/ds/symlink/cd4051b.pdf) 8-to-1 multiplexors were used to connect the trigger and echo pin from each sensor to the Pi. 
 
 As the echo response returned from the sensor is 5V logic, a voltage divider is included on the echo multiplexor to reduce this to the 3V3 logic accepted by the RaspberryPi. Pull down resistors were also used on the output of the trigger multiplexor to prevent any accidental triggers occurring on the sensors.
 
