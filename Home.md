@@ -18,5 +18,5 @@ Let Me Infotain You is a project developed at the University of Glasgow which br
 
 Explanation of how the system works can be found in the [software design](https://github.com/luishowell/infotainment-system/wiki/Software-Design) and [hardware design](https://github.com/luishowell/infotainment-system/wiki/Hardware-Design) pages of the wiki. Information on each specific component can be found in the subpages from the sidebar.
 
-Detailed information on each of the c++ classes can be found in the [Doxygen documentation](https://luishowell.github.io/infotainment-system/html/annotated.html).
+Detailed information on each of the c++ classes can be found in the [Doxygen documentation](https://luishowell.github.io/infotainment-system/annotated.html).
 
