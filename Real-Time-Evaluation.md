@@ -49,7 +49,7 @@ We used git with GitHub as the central repository. Commits were pushed to the de
 #### 18. What is the release strategy/publication/publicity? How is that measured and deemed to be successful?
 
 #### 19. Would users of social media or general users like it and share it?
-A manufacurer independant drop-in infotainment solution should appeal to owners of vehicles that lack this kind of system in their vehicle, particuarly older or inexpensive cars. 
+A manufacturer independant drop-in infotainment solution should appeal to owners of vehicles that lack this kind of system in their vehicle, particuarly older or inexpensive cars. 
 
 #### 20. Measurement of success of the application in the context of the problem given and an evaluation of it.
 Live diagnostics of OBD2 data is functional however not noticeably smooth/fast for certain vehicles. This cannot be negated due to limitations imposed by the OBD2 protocol. The accelerometer visualisation is very smooth at 60Hz. The parking sensor visualisation/warning-alarm is responsive and its performance is comparable to those found in integrated parking sensor system.  
