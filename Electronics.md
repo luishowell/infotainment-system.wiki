@@ -31,9 +31,15 @@ To reduce the number of connections to the RaspberryPi from the ultrasonic senso
 
 As the echo response returned from the sensor is 5V logic, a voltage divider is included on the echo multiplexor to reduce this to the 3V3 logic accepted by the RaspberryPi. Pull down resistors were also used on the output of the trigger multiplexor to prevent any accidental triggers occurring on the sensors.
 
-#### Layout
-The layout of the PCB was designed to create a shield board that slot on top of the RaspberryPi. Mounting holes were also included on the board for this reason. The PCB was designed to include a slot to allow for the camera to be connected while the PCB was in place, however this is now unneccesary with since the USB camera is to be used. The headers to connect the sensors were equally placed with sufficient distance between them for the cables.
+#### Final Schematic
 
+![](https://github.com/luishowell/infotainment-system/blob/master/Hardware/PCBs/ShieldPCB/Schematic/schematic_page_1.PNG)
+![](https://github.com/luishowell/infotainment-system/blob/master/Hardware/PCBs/ShieldPCB/Schematic/schematic_page_2.PNG)
+
+#### Layout
+The layout of the PCB was designed to create a shield board that slot on top of the RaspberryPi. Mounting holes were also included on the board for this reason. The PCB was designed to include a slot to allow for the camera to be connected while the PCB was in place, however this is now unneccesary with since the USB camera is to be used. The headers to connect the sensors were equally placed with sufficient distance between them for the cables. The layout is shown below.
+
+![](https://github.com/luishowell/infotainment-system/blob/master/Hardware/PCBs/ShieldPCB/PCB%20Layout/sensorBoardScreenshot.PNG)
 
 #### Complete PCB
 The full schmetic and layout for the PCB can be found in the [PCB folder](https://github.com/luishowell/infotainment-system/tree/master/Hardware/PCBs/ShieldPCB) in the repository.
