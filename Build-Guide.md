@@ -17,15 +17,23 @@ The hardware can be constructed as follows:
 
 3. Mount the PCB to the RaspberryPi
 
+![](https://github.com/luishowell/infotainment-system/blob/master/Media/WikiImages/BuildGuide/MountedPCB.jpg)
+
 4. Attach the case
+
+![](https://github.com/luishowell/infotainment-system/blob/master/Media/WikiImages/BuildGuide/MountedCase.jpg)
 
 5. Cut holes in the case for the sensor cables
 
-6. Manufacture the ultrasonic sensor cases
+6. Manufacture the [ultrasonic sensor cases]()
 
 7. Mount the ultrasonic sensors in the cases
 
+![](https://github.com/luishowell/infotainment-system/blob/master/Media/WikiImages/BuildGuide/SensorInCase.jpg)
+
 8. Connect the cable to the sensors
+
+![](https://github.com/luishowell/infotainment-system/blob/master/Media/WikiImages/BuildGuide/SensorWithCable.jpg)
 
 9. Mount the screen in the car
 
@@ -35,7 +43,7 @@ The hardware can be constructed as follows:
 
 12. Connect the OBD2 connector to the car
 
-13. Connect the 3mm port of the RaspberryPi to the car hi-fi system
+13. Connect the 3.5mm port of the RaspberryPi to the car hi-fi system
 
 14. Power the RaspberryPi
 
