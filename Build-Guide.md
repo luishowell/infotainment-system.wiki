@@ -15,7 +15,7 @@ To create the Let Me Infotain You system the following components are required. 
 | 4-pin 3m LED Strip Cables (with headers)       | 6        |
 | 3.5mm Aux Cable                                | 1        |
 | MicroUSB Cable                                 | 1        |
-| CD4051 Analogue Multiplexors (SOIC-16 package) | 2        |
+| CD4051 Multiplexors (SOIC-16 package)          | 2        |
 | Right-Angle 2-pin MOLEX Header                 | 1        |
 | 0805 2k Resistor                               | 1        |
 | 0805 1k Resistor                               | 3        |
