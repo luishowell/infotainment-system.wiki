@@ -31,10 +31,10 @@ Note that the latency of the obd2 bus, and thus the effective sampling period, i
 
 ## Media Mode
 The media screen features a music player and was implemented using the TagLib library and Qt multimedia's `QMediaPlayer` and `QMediaPlaylist` classes. Users can add and remove music from a playlist which displays each song and its respective metadata. Standard media controls are provided such as adjusting the volume, pausing and seeking the audio. 
-###Controls
+### Controls
 The main controls are provided by the `MediaControls` class, they include the play, pause, skip back, and skip forward buttons and the volume slider. Public slots are provided to change the volume slider value and enable/disable the play, pause, stop, and mute buttons when external events occur that are not button presses or slider changes such as changes in state of the `QMediaPlayer` (eg. a new song is started in the playlist).
-###Playlist
-Files are added to the playlist by launching a file explorer using `QFileDialog`, the selected mp3 files are then appended to the `QMediaPlaylist` and added to the displayed table. The file's metadata (information such as track name, artist etc and the album art) is obtained using the TagLib library, it is displayed in the playlist table and the album art of the current song is displayed on the right hand side. 
+### Playlist
+Files are added to the playlist by launching a file explorer using `QFileDialog`, the selected mp3 files are then appended to the `QMediaPlaylist` and added to the displayed table. The file's metadata (information such as track name, artist etc as well as the album art) is obtained using the TagLib library, it is displayed in the playlist table and the album art of the current song is displayed on the right hand side. The user can change the current song manually by pressing the skip button or pushing a selected track in the playlist and pressing play. 
 
 ```c++
 printf("hello world\n");
