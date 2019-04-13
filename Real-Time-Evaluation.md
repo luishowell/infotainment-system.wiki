@@ -52,7 +52,7 @@ We used git with GitHub as the central repository. Commits were pushed to the de
 A manufacurer independant drop-in infotainment solution should appeal to owners of vehicles that lack this kind of system in their vehicle, particuarly older or inexpensive cars. 
 
 #### 20. Measurement of success of the application in the context of the problem given and an evaluation of it.
-Live diagnostics of OBD2 data is functional however not noticeably smooth/fast for certain vehicles however this cannot be negated due to limitation imposed by the OBD2 protocol. The accelerometer visualisation is very smooth at 60Hz. The parking sensor visualisation/warning-alarm is responsive and its performance is comparable to those found in integrated parking sensor system.  
+Live diagnostics of OBD2 data is functional however not noticeably smooth/fast for certain vehicles. This cannot be negated due to limitations imposed by the OBD2 protocol. The accelerometer visualisation is very smooth at 60Hz. The parking sensor visualisation/warning-alarm is responsive and its performance is comparable to those found in integrated parking sensor system.  
 
 #### 21. The originality of the project, impact, usefulness and able to demonstrate real-time performance
 Inexpensive plug-in infotainment solutions are not common. The ability to add features previously unavailable for a given vehicle is very useful. 
