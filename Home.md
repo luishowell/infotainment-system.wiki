@@ -9,6 +9,9 @@ Let Me Infotain You is a project developed at the University of Glasgow which br
 * Display of fault codes and their descriptions
 * Media player 
 
+An overview of the system is shown below in the following diagram:
+![](https://github.com/luishowell/infotainment-system/blob/master/Media/SystemDiagram/systemDiagram.png)
+
 ## Getting Started
 
 * Instructions on how to assemble the hardware and build the software for the project can be found in the [build guide](https://github.com/luishowell/infotainment-system/wiki/Build-Guide).
