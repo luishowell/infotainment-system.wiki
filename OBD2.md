@@ -43,6 +43,6 @@ for (int i=0;i<dtc_codes.size();i++)
 
 ## Advanced Usage
 
-Full information for each method can be found in the [Doxygen documentation](https://luishowell.github.io/infotainment-system/html/classobd2.html).
+Full information for each method can be found in the [Doxygen documentation](https://luishowell.github.io/infotainment-system/classobd2.html).
 
 
