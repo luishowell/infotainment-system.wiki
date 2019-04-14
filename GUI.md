@@ -3,15 +3,15 @@ Authors: _Jamie Brown, Luis Howell_
 ## Overview
 The touchscreen GUI allows for easy access to the driver or passenger and has been designed to be minimal so as not to distract the driver for safety reasons. When powering up, the default main menu is displayed with four large buttons to access the different modes. The diagnostics mode allows for real-time display of vehicle information or data logging, the media mode features a music player, the error codes mode allows for the vehicle to be queried for its current faults, the parking mode features a rear-facing camera feed and parking sensor visualisation. 
 
-The UML diagram of the classes is shown below.
+The UML diagram of the classes is shown below. 
 
 ![](https://github.com/luishowell/infotainment-system/blob/master/Media/UML/GUICollab.png)
 
 ## State Manager
 Showing and closing of different screens (Diagnostics, Media, ErrorCodes, Parking) is handled by the `StateManager` class and can be thought of as a state machine. The currently displayed screen is represented as a state with certain button press events causing transitions. Pressing buttons on the main menu or pressing the home button for example. This is achieved using Qt's signals and slots mechanism. 
 
-A UML state-diagram of the StateManager is shown below.
-TODO
+A UML state-diagram showing the behaviour of the StateManager is shown below. In practice, the event driven nature of Qt means that many aspects of the GUI form complex nested state machines. To illustrate this without cluterring the diagram, a container has been added to show a child state machine for the diagnosics screen.
+![](https://github.com/luishowell/infotainment-system/blob/master/Media/UML/MainMenuStateMachine.png)
 
 ## Diagnostics Mode
 The diagnostics mode is represented by the `Diagnostics` class. It features a real-time display of vehicle information such as speed, rpm, and engine load. It also features a data logging feature. 
@@ -45,7 +45,3 @@ The main controls are provided by the `MediaControls` class, they include the pl
 
 ### Playlist
 Files are added to the playlist by launching a file explorer using `QFileDialog`, the selected mp3 files are then appended to the `QMediaPlaylist` and added to the displayed table. The file's metadata (information such as track name, artist etc as well as the album art) is obtained using the TagLib library, it is displayed in the playlist table and the album art of the current song is displayed on the right-hand side. The user can change the current song manually by pressing the skip button or pushing a selected track in the playlist and pressing play. 
-
-```c++
-printf("hello world\n");
-```
