@@ -66,7 +66,9 @@ The hardware can be constructed as follows:
 
 11. Connect and mount the rear-view camera
 
-12. Connect the OBD2 connector to the car
+12. Connect the OBD2 module to the car. The OBD2 port can usually be found under the dashboard, beneath the steering wheel. It may be behind a screw-off panel.
+
+![obd2 port location](https://github.com/luishowell/infotainment-system/blob/master/Media/WikiImages/BuildGuide/obd2_port.jpg?raw=true)
 
 13. Connect the 3.5mm port of the RaspberryPi to the car hi-fi system
 
