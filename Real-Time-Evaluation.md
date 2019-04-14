@@ -4,7 +4,7 @@
 The overall latency of the camera feed should be less than 100ms to be unnoticeable due to human reaction time. The overall latency of the parking sensor visualisation should be less than 100ms to be unnoticeable due to human reaction time. The OBD2 thread should ideally transmit potentially fast changing data (speed, rpm) at at least 24 samples per second to ensure a smooth display response. Overall latency is dependant on the reponse time for a given vehicle's OBD2 bus, more modern cars may be much faster. This is why only the currently displayed data is obtained at any time. 
 
 #### What deadlines need to be met?
-
+To ensure a smooth real-time response, each data acquisition operation should ideally finish before the next publish. This time is the publishing period of the associated thread's timer, this will depend on the type of data. For example, the accelerometer is published at a rate of 50Hz, the deadline is therefore 20ms. 
 
 #### What is the sampling rate?
 The accelerometer is set to sample at 100 Hz with an interrupt used to notify the RaspberryPi when the data is ready. The ultrasonic sensors are sampled continuously with the rate limited by the distance of an object from the sensor. Cheaper versions of the HC-SR04 sensor do not time out the echo pulse if there is no object in the maximum range and so a wait of 70 ms was required between reading each sensor. The sampling period of data from the OBD2 bus depends on the particular vehicle, we discovered that the time taken to return a value from a Fiat Panda was approximately ???. This is not ideal however the display of this data remains functional. 
@@ -13,11 +13,10 @@ The accelerometer is set to sample at 100 Hz with an interrupt used to notify th
 The refresh rate is 60Hz and only the current sample at refresh time is required so buffering is not necessary for sending data between the threads and the GUI display. Data is transmitted using Qt's signals and slots on a timer of 60Hz.
 
 #### How does the buffering impact on real-time performance and how much latency is introduced?
-There is no buffering since data is published on a timer at 60Hz, introducing even a very small buffer would incur very large latencies. As discovered, there is no need. 
-
-#### Postprocessing of data and how that introduces latencies/processor load?
+There is no buffering since data is published on a timer at 60Hz, introducing even a very small buffer would incur very large latencies. As discovered, there is no need. Circular buffering on the inputs may be introduced at a later date if new features are added that require DSP. 
 
 #### How many channels?
+Two I2C channels for the accelerometer and multiplexed parking sensors. A serial port for Bluetooth connection of an ELM OBD2 adapter. A USB port for a rear-facing camera or DSI channel if using the raspberry-pi camera.    
 
 #### What bus protocol should be used (I2C, SPI, ...) and why?
 I2C is used for the accelerometer as the I2C standard mode's speed of 100kbps is fast enough for this application and can be easily implemented with WiringPi. The ultrasonic sensors a simple two-wire protocol, with one connection to trigger a reading and another to provide an echo response. This gave the necessary accuracy for these sensors.
@@ -26,6 +25,7 @@ I2C is used for the accelerometer as the I2C standard mode's speed of 100kbps is
 The implementation was done in userspace. This is a soft/firm real-time system due to the lack of mechanical actuator control, a missed deadline is not catastrophic.   
 
 #### Data flow from hardware to GUI to output with data formats, latencies, processing and conversions.
+Each thread transmits to the GUI, custom structs containing the acquired data using Qt's signals and slots. They are passed by reference to prevent unnecessary copying of structures and thus avoiding potential latencies incurred from this. 
 
 #### How many threads are needed and/or how can the load be distributed to allow a responsive application?
 There are three threads dedicated to acquiring data as well as the main Qt executive event loop: the accelerometer thread, parking sensor thread and OBD2 thread. Each data acquisition operation is performed in a continuous loop (an exception is the slow OBD2 channel which is performed on a timer), the data is transmitted to the relevant GUI widget on a timer at realistic rates for the given thread (60Hz for the accelerometer for example), the screen refresh rate, to ensure unnecessary transmissions resulting in unwanted processing time don't occur. Qt events are processed at the end of each loop.
@@ -49,6 +49,7 @@ Joe Walker: Hardware design and drivers (accelerometer, parking sensors), mechan
 We used git with GitHub as the central repository. Commits were pushed to the dev branch (or other non-master branch) during the development of new features while either untested or containing known issues. After resolving these issues and performing integration tests in the vehicle, we merged to the master branch and additionally tagged as a new release. 
 
 #### What is the release strategy/publication/publicity? How is that measured and deemed to be successful?
+We created social media accounts for Instagram, YouTube and Twitter. We posted regular story updates and short videos to keep out followers updated. 
 
 #### Would users of social media or general users like it and share it?
 A manufacturer independent drop-in infotainment solution should appeal to owners of vehicles that lack this kind of system in their vehicle, particularly older or inexpensive cars. 
