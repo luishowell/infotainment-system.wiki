@@ -7,13 +7,13 @@ When live diagnostics is enabled, the thread obtains two parameters at any time,
 
 When the data logger is in use, live diagnostics is disabled and a new logging routine is started which is triggered when a logging request signal is received from the diagnostics screen. This signal passes a vector of strings containing the OBD2 PID codes of selected parameters to be logged. The routine starts by creating a csv file and populating the first row with the required titles. It then starts looping for each timestep and takes a time stamp before the set of selected parameters are determined using the `OBD2::decoded_cmd()` method. These values are then written to the csv file. Once logging is requested to stop, the thread returns to the live diagnostics routine. 
 
-The following sequence diagram illustrates the activity of the thread interactions of its participating entities. 
+The following sequence diagram illustrates the activity of the thread and the interactions of its participating entities. 
 ![](https://github.com/luishowell/infotainment-system/blob/master/Media/UML/OBD2ThreadSequence.png)
 
 ## Accelerometer Thread
 The thread begins by starting the publishing timer at a rate of 50Hz, it then begins the main acquisition routine. WiringPi's `digitalRead()` function is used to poll the edge-triggered interrupt pin connected to the accelerometer. When data is ready, it is acquired by using the `MMA8652FCR1::getData()` method which returns the acceleration values in x, y and z coordinates. When the timer expires, the current x, y, z values are published to the parking screen.   
 
-The following sequence diagram illustrates the activity of the thread interactions of its participating entities. 
+The following sequence diagram illustrates the activity of the thread and the interactions of its participating entities. 
 ![](https://github.com/luishowell/infotainment-system/blob/master/Media/UML/AccThreadSequence.png)
 
 ## Parking Sensor Thread
