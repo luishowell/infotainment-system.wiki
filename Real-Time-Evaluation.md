@@ -34,7 +34,7 @@ There are three threads dedicated to acquiring data as well as the main Qt execu
 The refresh rate of the touchscreen is 60Hz however the perceived rate at which certain GUI widgets are refreshed/repainted depends on the type of data that it receives. The g-force meter's refresh rate is clearly 60Hz as this is the rate its data is published. The perceived refresh rate of diagnostics dials/numbers will depend on the speed of a given vehicle's OBD2 bus. 
 
 #### 14. Structure of the software in classes, associated unit tests to turn it into reliable software
-All software is split into classes which are described in the [doxygen documentation](https://luishowell.github.io/infotainment-system/annotated.html). Unit tests are provided for the OBD2 class and for each of the sensor classes. Unit tests are described in more detail on their [wiki page](https://github.com/luishowell/infotainment-system/wiki/Unit-Testing).
+All software is split into classes which are described in the [doxygen documentation](https://luishowell.github.io/infotainment-system/annotated.html). Unit tests are provided for the OBD2 class and for each of the sensor classes. Unit tests were run on a continuous integration server when pushed and are described in more detail on their [wiki page](https://github.com/luishowell/infotainment-system/wiki/Unit-Testing).
 
 #### 15. Team structure: which roles in a team of 3 and how equal contributions are guaranteed?
 We held weekly sprints with biweekly standup meetings to distribute the task load. As this is a relatively short project (3 months), we used the Kanban style of Agile development to distribute the task loads. Our backlog and previous tasks can be seen on the Kanban board in the projects tab. 
