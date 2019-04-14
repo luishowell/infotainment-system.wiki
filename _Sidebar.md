@@ -2,7 +2,7 @@
 * [Build Guide](https://github.com/luishowell/infotainment-system/wiki/Build-Guide)
 * [User Guide](https://github.com/luishowell/infotainment-system/wiki/User-Guide)
 * [Software Design](https://github.com/luishowell/infotainment-system/wiki/Software-Design)
-  * [User Stories and UML](https://github.com/luishowell/infotainment-system/wiki/User-Stories-and-UML)
+  * [User Stories](https://github.com/luishowell/infotainment-system/wiki/User-Stories)
   * [OBD2](https://github.com/luishowell/infotainment-system/wiki/OBD2)
   * [Accelerometer](https://github.com/luishowell/infotainment-system/wiki/Accelerometer)
   * [Ultrasonic Sensors](https://github.com/luishowell/infotainment-system/wiki/Ultrasonic-Sensors)
