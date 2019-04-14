@@ -1,7 +1,7 @@
 ## Hardware 
 
 ### Parts List
-To create the Let Me Infotain You system the following components are required. A method of 3D printing and PCB fabrication will also be required.
+To create the Let Me Infotain You system, the following components are required. A method of 3D printing and PCB fabrication will also be required.
 
 | Part                                           | Quantity |
 |------------------------------------------------|----------|
@@ -31,75 +31,68 @@ To create the Let Me Infotain You system the following components are required. 
 
 The hardware can be constructed as follows:
 
-1. Manufacture and solder the [shield PCB](https://github.com/luishowell/infotainment-system/tree/master/Hardware/PCBs/ShieldPCB)
+**1. Manufacture and solder the** [shield PCB.](https://github.com/luishowell/infotainment-system/tree/master/Hardware/PCBs/ShieldPCB)
 
 .|  .
 :-------------------------:|:-------------------------:
 ![](https://github.com/luishowell/infotainment-system/blob/master/Media/WikiImages/BuildGuide/SolderingInProgress.jpg)  |  ![](https://github.com/luishowell/infotainment-system/blob/master/Media/WikiImages/BuildGuide/SolderedPCB.jpg)
 
+**2. Mount the RaspberryPi to the screen.**
 
-2. Mount the RaspberryPi to the screen
-
-3. Mount the PCB to the RaspberryPi
+**3. Mount the PCB to the RaspberryPi.**
 
 ![](https://github.com/luishowell/infotainment-system/blob/master/Media/WikiImages/BuildGuide/MountedPCB.jpg)
 
-4. Attach the case
+**4. Attach the case.**
 
 ![](https://github.com/luishowell/infotainment-system/blob/master/Media/WikiImages/BuildGuide/MountedCase.jpg)
 
-5. Cut holes in the case for the sensor cables
+**5. Cut holes in the case for the sensor cables.** We used a small drill to make initial holes and sanded down the edges.
 
 ![](https://github.com/luishowell/infotainment-system/blob/master/Media/WikiImages/BuildGuide/CaseHoles.jpg)
 
-6. Manufacture the [ultrasonic sensor cases](https://github.com/luishowell/infotainment-system/tree/master/Hardware/3DPrintedParts/UltrasonicSensorCase)
+**6. Manufacture the** [ultrasonic sensor cases.](https://github.com/luishowell/infotainment-system/tree/master/Hardware/3DPrintedParts/UltrasonicSensorCase) We'd recommend getting them 3D printed as this worked for us.
 
-In our case we 3D printed the cases.
-
-7. Mount the ultrasonic sensors in the cases
+**7. Mount the ultrasonic sensors in the cases.** You can use gorilla glue to seal the sensors if you wish, this will also help keep them as water resistant as possible and prevent the cable slipping in harsher environments.
 
 ![](https://github.com/luishowell/infotainment-system/blob/master/Media/WikiImages/BuildGuide/SensorInCase.jpg)
 
-8. Connect the cable to the sensors
+**8. Connect the cable to the sensors.**
 
 ![](https://github.com/luishowell/infotainment-system/blob/master/Media/WikiImages/BuildGuide/SensorWithCable.jpg)
 
-9. Mount the screen in the car
+**9. Mount the screen in the car.** Mounting will vary depending on the car, we used a large suction cup phone holder.
 
-Mounting will vary depending on the car, we used a suction cup phone holder.
-
-10. Connect the cables to the PCB and mount the sensors
-
+**10. Connect the cables to the PCB and mount the sensors.**
 Mounting will vary depending on the car, we used cable ties and adhesive velcro to attach the sensors.
 
-11. Connect and mount the rear-view camera
-
+**11. Connect and mount the rear-view camera.**
 Mounting will vary depending on the car, we used adhesive velcro to attach the camera.
 
-12. Connect the OBD2 module to the car. The OBD2 port can usually be found under the dashboard, beneath the steering wheel. It may be behind a screw-off panel.
+**12. Connect the OBD2 module to the car.** The OBD2 port can usually be found under the dashboard, beneath the steering wheel. It may be behind a screw-off panel.
 
 ![obd2 port location](https://github.com/luishowell/infotainment-system/blob/master/Media/WikiImages/BuildGuide/obd2_port.jpg?raw=true)
 
-13. Connect the 3.5mm port of the RaspberryPi to the car hi-fi system
+**13. Connect the 3.5mm port of the RaspberryPi to the car sound system.** This can be done by connecting a standard auxilary cable from the RaspberryPi to a 3.5mm audio input on your car stereo. 
 
-14. Power the RaspberryPi
+**14. Power the RaspberryPi.** Connect a micro-usb cable to a usb port in your car, or use a USB adapter. 
 
 ## Software
 
 The program can be built as follows:
 
-1. Clone the repo
+**1. Clone the repository.**
 ```
 git clone https://github.com/luishowell/infotainment-system.git
 ``` 
 
-2. Install all required packages using the install script
+**2. Install all required packages using the install script.**
 ```
 cd infotainment-system/
 sh infotainment-install.sh
 ```
 
-3. Build the program using the build script
+**3. Build the program using the build script.**
 ```
 cd Software/
 sh BuildAll.sh 
