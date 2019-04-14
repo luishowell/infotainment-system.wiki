@@ -31,9 +31,11 @@ Note that the latency of the obd2 bus, and thus the effective sampling period, i
 
 ## Parking Mode
 
-The parking screen consists of two widgets: a `QCameraViewfinder` for displaying the reversing camera and a `QLabel` containing a `QPixmap` to show the ultrasonic sensor visualisation. Every time a new set of ultrasonic sensor readings are received, the sensor distance visualisation is redrawn using `QPainter`. In addition to the sensor visualisation, there is also a series of beeps to indicate your distance from the closest object. This is achieved by scaling the shortest distance to a time period between beeps. A short distance results in a short time period, hence an increase in beep frequency. A `QTimer` is used to play a wav file after this time period has elapsed.
+The parking screen consists of two widgets: a `QCameraViewfinder` for displaying the reversing camera and a `QLabel` containing a `QPixmap` to show the ultrasonic sensor visualisation. Every time a new set of ultrasonic sensor readings are received, the sensor distance visualisation is redrawn using `QPainter`. In addition to the sensor visualisation, there is also a series of beeps to indicate your distance from the closest object. This is achieved by scaling the shortest distance to a time period between beeps. A short distance results in a short time period, hence an increase in beep frequency. A `QTimer` is used to play a wav file containing a beep after this time period has elapsed.
 
 ## Fault Codes Mode
+
+The fault code screen contains a `QTableWidget` table to store the error codes and two buttons to read and clear them. When the read/clear button is pressed, the corresponding command is sent to the car using the `obd2` class. The table is then updated based on the response from the OBD2 module.
 
 ## Media Mode
 The media screen features a music player and was implemented using the TagLib library and Qt multimedia's `QMediaPlayer` and `QMediaPlaylist` classes. Users can add and remove music from a playlist which displays each song and its respective metadata. Standard media controls are provided such as adjusting the volume, pausing and seeking the audio. 
