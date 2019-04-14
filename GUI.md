@@ -27,9 +27,11 @@ The `LoggerWindow` features eight buttons, one for each obd2 parameter. Unsuppor
 Shown below is a graph of logged data from a Fiat Panda.
 EXAMPLE GRAPH
 
-Note that the latency of the obd2 bus, and thus the effective sampling period, is increased linearly as more parameters are selected, this is because each parameter has to be queried individually. Therefore, fast data such as RPM will not log very reliably when logging many parameters.
+Note that the latency of the obd2 bus, and thus the effective sampling period, is increased linearly as more parameters are selected, this is because each parameter has to be queried sequentially. Therefore, fast data such as RPM will not log very reliably when logging many parameters.
 
 ## Parking Mode
+
+The parking screen consists of two widgets: a `QCameraViewfinder` for displaying the reversing camera and a `QLabel` containing a `QPixmap` to show the ultrasonic sensor visualisation. Every time a new set of ultrasonic sensor readings are received, the sensor distance visualisation is redrawn using `QPainter`. In addition to the sensor visualisation, there is also a series of beeps to indicate your distance from the closest object. This is achieved by scaling the shortest distance to a time period between beeps. A short distance results in a short time period, hence an increase in beep frequency. A `QTimer` is used to play a wav file after this time period has elapsed.
 
 ## Fault Codes Mode
 
