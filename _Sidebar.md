@@ -7,7 +7,7 @@
   * [Accelerometer](https://github.com/luishowell/infotainment-system/wiki/Accelerometer)
   * [Ultrasonic Sensors](https://github.com/luishowell/infotainment-system/wiki/Ultrasonic-Sensors)
   * [GUI](https://github.com/luishowell/infotainment-system/wiki/GUI)
-  * [Data Acquisition and Multi-Threading](https://github.com/luishowell/infotainment-system/wiki/Data-Acquisition-Multi-Threading)
+  * [Data Acquisition and Multi-Threading](https://github.com/luishowell/infotainment-system/wiki/Data-Acquisition-and-Multi-Threading)
   * [Unit Testing](https://github.com/luishowell/infotainment-system/wiki/Unit-Testing)
 * [Hardware Design](https://github.com/luishowell/infotainment-system/wiki/Hardware-Design)
   * [Electronics](https://github.com/luishowell/infotainment-system/wiki/Electronics)
