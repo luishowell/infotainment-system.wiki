@@ -3,10 +3,10 @@
 Let Me Infotain You is a project developed at the University of Glasgow which brings a variety of useful, modern features to any vehicle with an OBD2 port. The main features of this project are:
 
 * Modern GUI designed for use with a touchscreen
-* Live display and logging of vehicle information, e.g RPM, speed, temperatures
-* Vehicle acceleration display
+* Live display and logging of vehicle information such as: RPM, speed and temperatures
+* Vehicle acceleration display (G-Force meter)
 * Parking aid with reversing camera and ultrasonic sensor array
-* Display of fault codes and their descriptions
+* Fault detector with display of current fault codes and their descriptions
 * Media player 
 
 An overview of the system is shown below in the following diagram:
