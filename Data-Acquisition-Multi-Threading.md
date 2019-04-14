@@ -1,3 +1,4 @@
+Author: _Jamie Brown_
 ## Overview
 Data acquisition from inputs, accelerometer, parking sensors and OBD2, is performed in dedicated threads for each input. This helps to distribute the overall processing load, each thread obtains data using our defined library APIs for each input in continuous loops. The data is then transmitted to the relevant display on a timer. 
 
