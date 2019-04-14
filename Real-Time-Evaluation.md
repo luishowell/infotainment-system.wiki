@@ -1,5 +1,3 @@
-#### Assessment of the responsiveness of the application in the context of the task/environment.
-
 #### Overall latency permitted between physical event and output (control output or display of data).
 The overall latency of the camera feed should be less than 100ms to be unnoticeable due to human reaction time. The overall latency of the parking sensor visualisation should be less than 100ms to be unnoticeable due to human reaction time. The OBD2 thread should ideally transmit potentially fast changing data (speed, rpm) at at least 24 samples per second to ensure a smooth display response. Overall latency is dependant on the reponse time for a given vehicle's OBD2 bus, more modern cars may be much faster. This is why only the currently displayed data is obtained at any time. 
 
@@ -42,8 +40,6 @@ We held weekly sprints with biweekly standup meetings to distribute the task loa
 Jamie Brown: GUI programming, system integration. 
 Luis Howell: OBD2 interfacing, parking sensor and accelerometer visualisation.
 Joe Walker: Hardware design and drivers (accelerometer, parking sensors), mechanical design (sensor cases, cables, screen case).
-
-#### How much time is allocated to hardware, software and debugging and how is this interleaved?
 
 #### Which version control software is used? How are releases/milestones done and numbered?
 We used git with GitHub as the central repository. Commits were pushed to the dev branch (or other non-master branch) during the development of new features while either untested or containing known issues. After resolving these issues and performing integration tests in the vehicle, we merged to the master branch and additionally tagged as a new release. 
