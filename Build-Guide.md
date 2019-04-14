@@ -50,7 +50,11 @@ The hardware can be constructed as follows:
 
 5. Cut holes in the case for the sensor cables
 
-6. Manufacture the [ultrasonic sensor cases]()
+![](https://github.com/luishowell/infotainment-system/blob/master/Media/WikiImages/BuildGuide/CaseHoles.jpg)
+
+6. Manufacture the [ultrasonic sensor cases](https://github.com/luishowell/infotainment-system/tree/master/Hardware/3DPrintedParts/UltrasonicSensorCase)
+
+In our case we 3D printed the cases.
 
 7. Mount the ultrasonic sensors in the cases
 
@@ -62,9 +66,15 @@ The hardware can be constructed as follows:
 
 9. Mount the screen in the car
 
+Mounting will vary depending on the car, we used a suction cup phone holder.
+
 10. Connect the cables to the PCB and mount the sensors
 
+Mounting will vary depending on the car, we used cable ties and adhesive velcro to attach the sensors.
+
 11. Connect and mount the rear-view camera
+
+Mounting will vary depending on the car, we used adhesive velcro to attach the camera.
 
 12. Connect the OBD2 module to the car. The OBD2 port can usually be found under the dashboard, beneath the steering wheel. It may be behind a screw-off panel.
 
