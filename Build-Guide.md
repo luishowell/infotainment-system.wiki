@@ -73,9 +73,11 @@ Mounting will vary depending on the car, we used adhesive velcro to attach the c
 
 ![obd2 port location](https://github.com/luishowell/infotainment-system/blob/master/Media/WikiImages/BuildGuide/obd2_port.jpg?raw=true)
 
-**13. Connect the 3.5mm port of the RaspberryPi to the car sound system.** This can be done by connecting a standard auxilary cable from the RaspberryPi to a 3.5mm audio input on your car stereo. 
+**13. Connect the 3.5mm port of the RaspberryPi to the car sound system.** This can be done by connecting a standard auxiliary cable from the RaspberryPi to a 3.5mm audio input on your car stereo. 
 
-**14. Power the RaspberryPi.** Connect a micro-usb cable to a usb port in your car, or use a USB adapter. 
+**14. Disable onboard RapsberryPi Bluetooth module and connect USB Bluetooth adapter**. Due to the PCB and screen case, the signal of the onboard Bluetooth chip is not strong enough to work reliably with the Bluetooth OBD2 module. Onboard Bluetooth can be disabled by adding `dtoverlay=pi3-disable-bt` to `/boot/config.txt` and rebooting. Any reliable USB Bluetooth adapter may be used.
+
+**15. Power the RaspberryPi.** Connect a micro-USB cable to a USB port in your car, or use a USB adapter. 
 
 ## Software
 
