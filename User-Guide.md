@@ -10,6 +10,8 @@ Ensure the OBD2 Bluetooth module is connected to a serial port, this can be done
 
 The infotainment system can then be run from the _infotainment-system/Software/_ directory with `sh run.sh`.
 
+### Choosing Diagnostics View
+
 ### Home Screen
 
 ![home screen](https://github.com/luishowell/infotainment-system/blob/master/Media/Screenshots/home_screen.PNG?raw=true)
