@@ -6,6 +6,8 @@ To ensure merges with the master branch do not break the build, a [Travis CI](ht
 
 ## Unit Tests
 
+The unit testing framework chosen was QTest as this integrated easily with our Qt based infrastructure. An executable is generated for each set of unit tests for a given class.
+
 There are units tests for the following classes:
 * [obd2](https://luishowell.github.io/infotainment-system/classobd2.html): OBD2 vehicle communication over Bluetooth.
 * [sensor_board](https://luishowell.github.io/infotainment-system/classsensor__board.html): Control of the ultrasonic sensors through the mux
