@@ -1,7 +1,7 @@
 ## State Manager
 Showing and closing of different screens (Diagnostics, Media, ErrorCodes, Parking) is handled by the `StateManager` class and can be thought of as a state machine. The currently displayed screen is represented as a state with certain button press events causing transitions. Pressing buttons on the main menu or pressing the home button for example. This is achieved using Qt's signals and slots mechanism. 
 
-A UML state-diagram showing the behaviour of the StateManager is shown below. In practice, the event driven nature of Qt means that many aspects of the GUI form complex nested state machines. To illustrate this without cluterring the diagram, a container has been added to show a child state machine for the diagnosics screen.
+A UML state-diagram showing the behaviour of the `StateManager` is shown below. In practice, the event driven nature of Qt means that many aspects of the GUI form complex nested state machines. To illustrate this without cluterring the diagram, a container has been added to show a child state machine for the diagnosics screen.
 ![](https://github.com/luishowell/infotainment-system/blob/master/Media/UML/MainMenuStateMachine.png)
 
 ## Diagnostics Mode
