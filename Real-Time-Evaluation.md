@@ -14,7 +14,7 @@ The refresh rate is 60Hz and only the current sample at refresh time is required
 There is no buffering since data is published on a timer at 60Hz, introducing even a very small buffer would incur very large latencies. As discovered, there is no need. Circular buffering on the inputs may be introduced at a later date if new features are added that require DSP. 
 
 #### How many channels?
-Two I2C channels for the accelerometer and multiplexed parking sensors. A serial port for Bluetooth connection of an ELM OBD2 adapter. A USB port for a rear-facing camera or DSI channel if using the raspberry-pi camera.    
+One I2C channel for the accelerometer and one channel using a specific two-wire protocol for the multiplexed parking sensors. A serial port for Bluetooth connection of an ELM OBD2 adapter. A USB port for a rear-facing camera or DSI channel if using the raspberry-pi camera. A DSI channel is used for the touch screen display.    
 
 #### What bus protocol should be used (I2C, SPI, ...) and why?
 I2C is used for the accelerometer as the I2C standard mode's speed of 100kbps is fast enough for this application and can be easily implemented with WiringPi. The ultrasonic sensors a simple two-wire protocol, with one connection to trigger a reading and another to provide an echo response. This gave the necessary accuracy for these sensors.
@@ -37,18 +37,18 @@ All software is split into classes which are described in the [doxygen documenta
 #### Team structure: which roles in a team of 3 and how equal contributions are guaranteed?
 We held weekly sprints with biweekly standup meetings to distribute the task load. As this is a relatively short project (3 months), we used the Kanban style of Agile development to distribute the task loads. Our backlog and previous tasks can be seen on the Kanban board in the projects tab. 
 
-Jamie Brown: GUI programming, system integration. 
-Luis Howell: OBD2 interfacing, parking sensor and accelerometer visualisation.
+Jamie Brown: GUI programming, system integration, media player. 
+Luis Howell: OBD2 interfacing, parking sensor and accelerometer visualisation, camera integration.
 Joe Walker: Hardware design and drivers (accelerometer, parking sensors), mechanical design (sensor cases, cables, screen case).
 
 #### Which version control software is used? How are releases/milestones done and numbered?
 We used git with GitHub as the central repository. Commits were pushed to the dev branch (or other non-master branch) during the development of new features while either untested or containing known issues. After resolving these issues and performing integration tests in the vehicle, we merged to the master branch and additionally tagged as a new release. 
 
 #### What is the release strategy/publication/publicity? How is that measured and deemed to be successful?
-We created social media accounts for Instagram, YouTube and Twitter. We posted regular story updates and short videos to keep out followers updated. 
+We created social media accounts for Instagram, YouTube and Twitter. We posted regular story updates and short videos to keep our followers updated. 
 
 #### Would users of social media or general users like it and share it?
-A manufacturer independent drop-in infotainment solution should appeal to owners of vehicles that lack this kind of system in their vehicle, particularly older or inexpensive cars. 
+A manufacturer independent drop-in infotainment solution should appeal to owners of vehicles that lack this kind of system in their vehicle, particularly older or inexpensive cars. The project received over 200 likes across all social media posts showing good engagement.
 
 #### Measurement of success of the application in the context of the problem given and an evaluation of it.
 Live diagnostics of OBD2 data is functional however not noticeably smooth/fast for certain vehicles. This cannot be negated due to limitations imposed by the OBD2 protocol. The accelerometer visualisation is very smooth at 60Hz. The parking sensor visualisation/warning-alarm is responsive and its performance is comparable to those found in integrated parking sensor systems.  
