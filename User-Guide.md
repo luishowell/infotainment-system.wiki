@@ -27,6 +27,99 @@ Once the program has completed its startup routine you will be presented with th
 
 This screen allows you to view and log live information from the vehicle and accelerometer. On the right hand of the screen are buttons showing the vehicle information which can be displayed. If a button is greyed out, the parameter is not supported by your vehicle. When a button is pressed, one of the two gauges on the left will be changed to that parameter. To log data from the vehicle, the logging window can be opened with the journey logger button. Supported parameters which can be logged are in white while unsupported are red. Logging parameters can be selected by pressing the white box. Once all the desired parameters have been selected, logging can be started with the start logging button. When you have stopped the logging, the window may be closed and the data is saved as a .csv file in the main directory. If a USB drive is connected, the logging data will automatically be saved there. For all screens, the home button at the bottom of the display can be used to return to the home screen.
 
+### Journey Logger
+Pressing the "Journey Logger" button launches the data logger dialog window. Supported parameters to log are shown in white while unselected, press those you wish to log for a given journey, they will turn green. Parameters unsupported by your vehicle are shown in red. Once you are ready to begin, make sure you have inserted a USB drive and press "Start Logging" before driving. Once you have finished your journey, press "Close and Export" to export the recorded data file to your USB stick. The format of this file is csv, an example Python script is shown below which plots the data. This script can be used for any set of selected parameters.
+
+```python
+#!/bin/python3
+
+import pandas
+import matplotlib.pyplot as plt
+import matplotlib.patches as mpatches
+
+data = pandas.read_csv('DataLog.csv')
+names = list(data)
+lines = len(data.index)
+columns = len(data.columns)
+
+time = []
+speed = []
+temp = []
+gear = []
+load = []
+rpm = []
+throttle = []
+runtime = []
+pressure = []
+
+for i in range(lines):
+    time.append(data['Time'][i])
+    for j in range(columns):
+        #print(j)
+        if names[j]=='Speed':
+            speed.append(data[names[j]][i])
+        elif names[j]=='RPM':
+            rpm.append(data[names[j]][i])
+        elif names[j]=='Air-Temperature':
+            temp.append(data[names[j]][i])
+        elif names[j]=='Engine-Load':         
+            load.append(data[names[j]][i])
+        elif names[j]=='Current-Gear':
+            gear.append(data[names[j]][i])
+        elif names[j]=='Throttle':
+            throttle.append(data[names[j]][i])
+        elif names[j]=='Engine-Runtime':
+            runtime.append(data[names[j]][i])
+        elif names[j]=='Fuel-Pressure':
+            pressure.append(data[names[j]][i])
+
+green = mpatches.Patch(color='g', label='Speed')
+blue = mpatches.Patch(color='b', label='RPM')
+red = mpatches.Patch(color='r', label='Air-Temperature')
+cyan = mpatches.Patch(color='c', label='Engine-Load')
+magenta = mpatches.Patch(color='m', label='Current-Gear')
+yellow = mpatches.Patch(color='y', label='Throttle')
+black = mpatches.Patch(color='k', label='Engine-Runtime')
+
+handles = []
+
+for j in range(columns):
+    if names[j]=='Speed':
+        plt.plot(time, speed, 'g')
+        handles.append(green)
+    elif names[j]=='RPM':
+        plt.plot(time, rpm, 'b')
+        handles.append(blue)
+    elif names[j]=='Air-Temperature':
+        plt.plot(time, temp, 'r')
+        handles.append(red)
+    elif names[j]=='Engine-Load':         
+        plt.plot(time, load, 'c')
+        handles.append(cyan)
+    elif names[j]=='Current-Gear':
+        plt.plot(time, gear, 'm')
+        handles.append(magenta)
+    elif names[j]=='Throttle':
+        plt.plot(time, throttle, 'y')
+        handles.append(yellow)
+    elif names[j]=='Engine-Runtime':
+        plt.plot(time, runtime, 'k')
+        handles.append(black)
+    elif names[j]=='Fuel-Pressure':
+        plt.plot(time, pressure)
+
+
+plt.legend(handles=handles)
+plt.xlabel('Time (s)')
+plt.ylabel('OBD Outputs')
+plt.title('Data Logger Example')
+plt.show()
+
+```
+
+An example graph is shown below, we gathered this data from a short drive in a Fiat Panda.
+![](https://github.com/luishowell/infotainment-system/blob/master/Media/WikiImages/DataLoggerExample.png)
+
 ### Media
 
 ![media screen](https://github.com/luishowell/infotainment-system/blob/master/Media/Screenshots/media_screen.PNG?raw=true)
