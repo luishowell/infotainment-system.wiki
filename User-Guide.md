@@ -28,7 +28,15 @@ Once the program has completed its startup routine you will be presented with th
 This screen allows you to view and log live information from the vehicle and accelerometer. On the right hand of the screen are buttons showing the vehicle information which can be displayed. If a button is greyed out, the parameter is not supported by your vehicle. When a button is pressed, one of the two gauges on the left will be changed to that parameter. To log data from the vehicle, the logging window can be opened with the journey logger button. Supported parameters which can be logged are in white while unsupported are red. Logging parameters can be selected by pressing the white box. Once all the desired parameters have been selected, logging can be started with the start logging button. When you have stopped the logging, the window may be closed and the data is saved as a .csv file in the main directory. If a USB drive is connected, the logging data will automatically be saved there. For all screens, the home button at the bottom of the display can be used to return to the home screen.
 
 ### Journey Logger
-Pressing the "Journey Logger" button launches the data logger dialog window. Supported parameters to log are shown in white while unselected, press those you wish to log for a given journey, they will turn green. Parameters unsupported by your vehicle are shown in red. Once you are ready to begin, make sure you have inserted a USB drive and press "Start Logging" before driving. Once you have finished your journey, press "Close and Export" to export the recorded data file to your USB stick. The format of this file is csv, an example Python script is shown below which plots the data. This script can be used for any set of selected parameters.
+Pressing the "Journey Logger" button launches the data logger dialog window. Supported parameters to log are shown in white while unselected, press those you wish to log for a given journey, they will turn green. Parameters unsupported by your vehicle are shown in red. 
+
+![](https://github.com/luishowell/infotainment-system/blob/master/Media/Screenshots/LoggerSelect.png)
+
+Once you are ready to begin, make sure you have inserted a USB drive and press "Start Logging" before driving. Once you have finished your journey, press "Close and Export" to export the recorded data file to your USB stick.
+
+![](https://github.com/luishowell/infotainment-system/blob/master/Media/Screenshots/LoggerLogging.png)
+
+The format of this file is csv, an example Python script is shown below which plots the data. This script can be used for any set of selected parameters.
 
 ```python
 #!/bin/python3
