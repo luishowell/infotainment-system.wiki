@@ -5,7 +5,7 @@ The class has been written specifically for this project but could easily be ada
 
 Shown below is a UML collaboration diagram of the class.
 
-![](https://github.com/luishowell/infotainment-system/blob/master/Media/UML/OBD2collab.png)
+![](https://github.com/luishowell/infotainment-system/blob/master/Media/UML/AccCollab.png)
 
 ## Initialisation
 The MMA8652FCR1 class is initialised as below with the device ID of the sensor and the pins on the RaspberryPi that are connected to the two interrupt pins. Pin numbers are taken from the [WiringPi configuration](https://pinout.xyz/pinout/wiringpi). For this sensor, the device ID should be 0x1D, however, the class could be expanded to work with other sensors in the [MMA series](https://uk.farnell.com/c/semiconductors-ics/ic-sensors/mems-accelerometers?brand=nxp&st=mma). The initialisation function configures the relevant pins, attempts to connect to the device and configures the registers to a default state for this project. The function returns a bool value indicating if the device was connected to successfully or not.
