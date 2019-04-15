@@ -10,7 +10,10 @@ Ensure the OBD2 Bluetooth module is connected to a serial port, this can be done
 
 The infotainment system can then be run from the _infotainment-system/Software/_ directory with `sh run.sh`.
 
-### Choosing Diagnostics View
+### Choosing the Diagnostics Gauge/Dial Mode
+On startup you will be shown the following dialog window, it will ask you if you want to enable "fancy gauges/dials". Fancy gauges and dials are used to display live diagnostics data by default, they look nice however can be particularly slow to load in on certain hardware platforms such as the RaspberryPi. To get around this, you can press no to disable them, the live data will be displayed using simple seven-segment numbers instead.
+
+![](https://github.com/luishowell/infotainment-system/blob/master/Media/Screenshots/FancyGaugesDialog.png)
 
 ### Home Screen
 
