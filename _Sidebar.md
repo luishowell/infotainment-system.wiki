@@ -12,4 +12,4 @@
 * [Hardware Design](https://github.com/luishowell/infotainment-system/wiki/Hardware-Design)
   * [Electronics](https://github.com/luishowell/infotainment-system/wiki/Electronics)
   * [Mechanical](https://github.com/luishowell/infotainment-system/wiki/Mechanical)
-* [Project Criteria and Evaluation](https://github.com/luishowell/infotainment-system/wiki/Real-Time-Evaluation)
+* [Project Criteria and Evaluation](https://github.com/luishowell/infotainment-system/wiki/Project-Criteria-and-Evaluation)
